@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ayo Belajar – Membaca & Berhitung</title>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
   *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
   body{font-family:'Baloo 2',system-ui,sans-serif;background:#FFF4E6;color:#2B2D5C;min-height:100vh;
@@ -49,7 +49,7 @@
   .big-btn:active{transform:translateY(6px);box-shadow:0 4px 0 #1E8F85}
   .trophy{font-size:150px;animation:bounce 1s infinite alternate;margin-top:20px}
   @keyframes bounce{to{transform:translateY(-20px)}}
-  .parts{display:flex;gap:20px;flex-wrap:wrap;justify-content:center;margin-top:10px}
+  .parts{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:10px}
   .part{width:min(44vw,250px);padding:16px 8px;border-radius:36px;color:#fff;display:flex;flex-direction:column;
         align-items:center;gap:4px;box-shadow:0 10px 0 rgba(0,0,0,.2)}
   .part:active{transform:translateY(6px);box-shadow:0 4px 0 rgba(0,0,0,.2)}
@@ -117,6 +117,68 @@
   .m-ans.wrong{background:#FFD0C7;border-color:#FF8A75;box-shadow:0 10px 0 #FF8A75;animation:shake .4s}
   .confetti{position:fixed;top:-40px;font-size:32px;pointer-events:none;animation:fall linear forwards;z-index:9}
   @keyframes fall{to{transform:translateY(110vh) rotate(540deg)}}
+
+/* ===== BAGIAN 5: BAHASA INGGRIS (Kelas Inggris) ===== */
+#en{color-scheme:light dark;--bg:light-dark(#ffd84d,#1d2440);--card:light-dark(#fff,#2b3457);--ink:light-dark(#1f2a44,#f4f1e6);--soft:light-dark(#5a6378,#b9bfd6);--blue:light-dark(#2f7de1,#6fb0ff);--coral:#ff6b57;--line:light-dark(#f0c21a,#3c4672)}
+#en *{box-sizing:border-box;min-width:0}
+#en{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.5 "Baloo 2",system-ui,sans-serif;overflow-x:clip}
+#en .band{padding:clamp(20px,4vw,48px) max(5vw,16px)}
+#en .wrap{max-width:1240px;margin:0 auto}
+#en button{font:inherit;color:inherit;cursor:pointer;border:0;min-height:44px}
+#en button:focus-visible{outline:4px solid var(--blue);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){#en *,#en *::before,#en *::after{animation:none!important;transition:none!important}}
+#en .top{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;justify-content:space-between}
+#en h1{font-size:clamp(32px,6vw,52px);line-height:1.05;margin:0;font-weight:800;text-wrap:balance}
+#en .sub{margin:6px 0 0;color:var(--ink);opacity:.8}
+#en .acts{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+#en .big{background:var(--coral);color:#fff;font-weight:800;font-size:20px;padding:10px 26px;border-radius:999px;box-shadow:0 5px 0 #c94a39}
+#en .big:active{transform:translateY(3px);box-shadow:0 2px 0 #c94a39}
+#en .estars{background:var(--card);border-radius:999px;padding:8px 18px;font-weight:800;font-size:20px}
+#en .say{background:var(--card);border-radius:22px;padding:14px 20px;margin-top:18px;font-size:clamp(20px,3vw,28px);font-weight:700;display:flex;gap:12px;align-items:center;min-height:72px}
+#en .say .edot{width:18px;height:18px;border-radius:50%;background:var(--line);flex:none}
+#en .say.on .edot{background:var(--coral);animation:epulse .6s infinite alternate}
+@keyframes epulse{to{transform:scale(1.5)}}
+#en .warn{display:none;margin-top:10px;background:var(--card);border-radius:14px;padding:10px 16px;color:var(--coral)}
+#en .bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:16px}
+#en .tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x mandatory}
+#en .tab{flex:none;scroll-snap-align:start;background:var(--card);border-radius:999px;padding:6px 18px;font-weight:700;font-size:18px;border:3px solid transparent}
+#en .tab[aria-selected=true]{border-color:var(--blue);color:var(--blue)}
+#en .eopts{display:flex;flex-wrap:wrap;gap:8px}
+#en .pill{background:var(--card);border-radius:999px;padding:6px 16px;font-weight:700}
+#en .pill[aria-pressed=true]{background:var(--blue);color:#fff}
+#en .lesson{background:var(--card);border-radius:28px;padding:clamp(16px,3vw,28px)}
+#en .lhead{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:baseline;justify-content:space-between;margin-bottom:14px}
+#en .lhead h2{margin:0;font-size:clamp(26px,4vw,36px);line-height:1.1}
+#en .lhead p{margin:0;color:var(--soft)}
+#en .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+#en .c{background:var(--bg);border-radius:22px;padding:14px 10px 10px;display:flex;flex-direction:column;align-items:center;gap:4px;box-shadow:0 5px 0 var(--line);transition:transform .15s}
+#en .c:active,#en .c.hit{transform:scale(.95)}
+#en .c.ok{background:#7ed957;color:#1f2a44}
+#en .c.no{animation:eshake .35s}
+@keyframes eshake{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+#en .epic{font-size:64px;line-height:1.1;height:80px;display:grid;place-items:center}
+#en .sw{width:76px;height:76px;border-radius:50%;border:4px solid rgba(0,0,0,.12)}
+#en .num{font-size:60px;font-weight:800;color:var(--blue);line-height:1.2}
+#en .en{font-size:24px;font-weight:800;line-height:1.1;text-align:center}
+#en .idn{font-size:15px;color:var(--soft);text-align:center}
+#en .quiz .en,#en .quiz .idn{visibility:hidden}
+#en .qbox{display:none;margin-bottom:14px;gap:10px;flex-wrap:wrap;align-items:center}
+#en .quiz .qbox{display:flex}
+#en .qbox .eq{font-size:clamp(22px,3vw,30px);font-weight:800;flex:1}
+#en .ghost{background:var(--bg);border-radius:999px;padding:6px 18px;font-weight:700}
+#en .guide{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
+#en .g{background:var(--card);border-radius:22px;padding:18px 20px}
+#en .g h3{margin:0 0 6px;font-size:22px;line-height:1.15}
+#en .g p,#en .g ol{margin:0;color:var(--soft)}
+#en .g ol{padding-left:20px}
+#en h2.s{font-size:clamp(26px,4vw,36px);margin:0 0 14px;line-height:1.1}
+#english{max-width:1100px;padding:0 0 20px;gap:0}
+#en{width:100%;border-radius:28px;overflow:hidden}
+#en h1{color:inherit;text-shadow:none;text-align:left}
+#en .sub{font-size:17px;text-align:left}
+.p5{background:#F15BB5}
+.big-btn.alt6{background:#F15BB5;box-shadow:0 10px 0 #C23A8E}
+
 </style>
 </head>
 <body>
@@ -129,6 +191,7 @@
     <button class="part p2" data-go="2"><span class="ic">📖</span><span class="nm">Bagian 2<br>Bacaan</span><span class="ds">baca cerita pendek</span></button>
     <button class="part p3" data-go="3"><span class="ic">✏️</span><span class="nm">Bagian 3<br>Jawab</span><span class="ds">tulis jawabannya</span></button>
     <button class="part p4" data-go="4"><span class="ic">➕➖</span><span class="nm">Bagian 4<br>Berhitung</span><span class="ds">tambah &amp; kurang</span></button>
+    <button class="part p5" data-go="5"><span class="ic">🗣️</span><span class="nm">Bagian 5<br>Bahasa Inggris</span><span class="ds">ketuk &amp; dengarkan</span></button>
   </div>
 </section>
 
@@ -213,6 +276,7 @@
   <div class="trophy">🏆</div>
   <h1>Hebat Sekali!</h1>
   <p class="sub">Kamu dapat 10 bintang! ⭐</p>
+  <button class="big-btn alt6" id="toPart5">Lanjut Bagian 5 🗣️</button>
   <button class="big-btn alt5" id="again4">Main Lagi 🔁</button>
   <button class="big-btn alt3" data-home>Menu 🏠</button>
 </section>
@@ -224,6 +288,63 @@
   <button class="big-btn alt4" id="toPart3">Lanjut Bagian 3 ✏️</button>
   <button class="big-btn alt" id="again2">Main Lagi 🔁</button>
   <button class="big-btn alt3" data-home>Menu 🏠</button>
+</section>
+
+<section class="screen" id="english">
+  <div class="bar" style="padding:10px 14px">
+    <button class="icon-btn" data-home aria-label="Kembali">🏠</button>
+  </div>
+  <div id="en">
+<header class="band" style="padding-bottom:12px">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1>Kelas Inggris</h1>
+        <p class="sub">Ketuk gambar, dengarkan, lalu tirukan bersama.</p>
+      </div>
+      <div class="acts">
+        <button class="big" id="en-start">Mulai: Hello, Guys!</button>
+        <span class="estars" id="en-stars" aria-live="polite">Bintang: 0</span>
+      </div>
+    </div>
+    <div class="say" id="en-say" aria-live="polite"><span class="edot"></span><span id="en-sayTxt">Tekan tombol Mulai untuk menyalakan suara.</span></div>
+    <div class="warn" id="en-warn">Browser ini belum bisa mengeluarkan suara. Coba buka di Chrome atau Safari terbaru, dan pastikan volume menyala.</div>
+  </div>
+</header>
+
+
+<main class="band" style="padding-top:8px">
+  <div class="wrap">
+    <div class="bar">
+      <div class="tabs" id="en-tabs" role="tablist"></div>
+      <div class="eopts">
+        <button class="pill" id="en-mLearn" aria-pressed="true">Belajar</button>
+        <button class="pill" id="en-mQuiz" aria-pressed="false">Tebak-tebakan</button>
+        <button class="pill" id="en-slow" aria-pressed="true">Pelan</button>
+        <button class="pill" id="en-indo" aria-pressed="true">Arti Indonesia</button>
+      </div>
+    </div>
+    <section class="lesson" id="en-lesson">
+      <div class="lhead"><h2 id="en-lt"></h2><p id="en-ld"></p></div>
+      <div class="qbox"><span class="eq" id="en-q"></span><button class="ghost" id="en-rep">Ulangi soal</button><button class="ghost" id="en-skip">Soal lain</button></div>
+      <div class="grid" id="en-grid"></div>
+    </section>
+  </div>
+</main>
+
+
+<section class="band" style="padding-top:8px">
+  <div class="wrap">
+    <h2 class="s">Panduan untuk Ayah/Bunda</h2>
+    <div class="guide">
+      <div class="g"><h3>Cara metode voice over</h3><ol><li>Ketuk gambar, anak mendengar kata Inggrisnya.</li><li>Ajak anak menirukan 2–3 kali.</li><li>Tunjuk benda aslinya di rumah.</li></ol></div>
+      <div class="g"><h3>Durasi ideal</h3><p>10–15 menit sehari, satu pelajaran saja. Berhenti saat anak masih senang, supaya besok ia ingin lagi.</p></div>
+      <div class="g"><h3>Urutan yang disarankan</h3><p>Hello → Colors → Numbers → Animals → Fruits → Body → Family. Mainkan Tebak-tebakan setelah anak hafal sebagian besar kata.</p></div>
+      <div class="g"><h3>Tips suara</h3><p>Biarkan tombol "Pelan" menyala untuk awal. Matikan "Arti Indonesia" kalau anak sudah paham, agar ia terbiasa mendengar bahasa Inggris saja.</p></div>
+    </div>
+  </div>
+</section>
+  </div>
 </section>
 
 <script>
@@ -652,8 +773,122 @@ $('helpBtn4').addEventListener('click', ()=> mCur && say(mText(mCur)));
 $('toPart4').addEventListener('click', startMath);
 $('again4').addEventListener('click', startMath);
 
+/* ================= BAGIAN 5: BAHASA INGGRIS ================= */
+function startEnglish(){ try{speechSynthesis.cancel();}catch(e){} showScreen('english'); }
+$('toPart5').addEventListener('click', startEnglish);
+/* kode asli Kelas Inggris (dibungkus supaya tidak bentrok) */
+(function(){
+
+const L=[
+ {k:'hello',t:'Hello!',d:'Salam dan kata sopan',intro:'Let’s say hello!',items:[
+  ['Hello','Halo','👋'],['Good morning','Selamat pagi','🌅'],['Good night','Selamat malam','🌙'],['Thank you','Terima kasih','🙏'],['Please','Tolong','🤲'],['Sorry','Maaf','🥺'],['Goodbye','Selamat tinggal','🙋'],['I love you','Aku sayang kamu','❤️']]},
+ {k:'colors',t:'Colors',d:'Warna-warni',intro:'Let’s learn colors!',items:[
+  ['Red','Merah','#e63946'],['Blue','Biru','#2f7de1'],['Yellow','Kuning','#ffd60a'],['Green','Hijau','#38b000'],['Orange','Oranye','#fb8500'],['Purple','Ungu','#8e44ad'],['Pink','Merah muda','#ff8fab'],['Black','Hitam','#1b1b1b'],['White','Putih','#ffffff'],['Brown','Cokelat','#8b5a2b']],sw:1},
+ {k:'numbers',t:'Numbers',d:'Angka 1 sampai 10',intro:'Let’s count together!',items:[
+  ['One','Satu','1'],['Two','Dua','2'],['Three','Tiga','3'],['Four','Empat','4'],['Five','Lima','5'],['Six','Enam','6'],['Seven','Tujuh','7'],['Eight','Delapan','8'],['Nine','Sembilan','9'],['Ten','Sepuluh','10']],num:1},
+ {k:'animals',t:'Animals',d:'Hewan',intro:'Let’s meet the animals!',items:[
+  ['Cat','Kucing','🐱'],['Dog','Anjing','🐶'],['Bird','Burung','🐦'],['Fish','Ikan','🐟'],['Chicken','Ayam','🐔'],['Cow','Sapi','🐮'],['Elephant','Gajah','🐘'],['Monkey','Monyet','🐵'],['Rabbit','Kelinci','🐰'],['Lion','Singa','🦁']]},
+ {k:'fruits',t:'Fruits',d:'Buah-buahan',intro:'Yummy fruits!',items:[
+  ['Apple','Apel','🍎'],['Banana','Pisang','🍌'],['Orange','Jeruk','🍊'],['Grapes','Anggur','🍇'],['Watermelon','Semangka','🍉'],['Mango','Mangga','🥭'],['Strawberry','Stroberi','🍓'],['Pineapple','Nanas','🍍']]},
+ {k:'body',t:'My Body',d:'Anggota tubuh',intro:'Touch your body!',items:[
+  ['Eyes','Mata','👀'],['Ears','Telinga','👂'],['Nose','Hidung','👃'],['Mouth','Mulut','👄'],['Hand','Tangan','✋'],['Foot','Kaki','🦶'],['Teeth','Gigi','🦷'],['Hair','Rambut','💇']]},
+ {k:'family',t:'Family',d:'Keluarga',intro:'This is my family!',items:[
+  ['Mother','Ibu','👩'],['Father','Ayah','👨'],['Brother','Saudara laki-laki','👦'],['Sister','Saudara perempuan','👧'],['Grandmother','Nenek','👵'],['Grandfather','Kakek','👴'],['Baby','Bayi','👶'],['Family','Keluarga','👨‍👩‍👧']]}
+];
+const $=s=>document.getElementById(s);
+const store={get(k,d){try{const v=localStorage.getItem('azka_'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('azka_'+k,JSON.stringify(v))}catch(e){}}};
+let cur=store.get('lesson','hello'),quiz=false,slow=store.get('slow',true),indo=store.get('indo',true),stars=store.get('stars',0),target=null;
+const synth=window.speechSynthesis;let voices=[];
+const loadV=()=>{voices=synth?synth.getVoices():[]};
+if(synth){loadV();synth.onvoiceschanged=loadV}else{$('en-warn').style.display='block'}
+const pick=lang=>voices.find(v=>v.lang.replace('_','-').toLowerCase().startsWith(lang)&&/female|samantha|google/i.test(v.name))||voices.find(v=>v.lang.replace('_','-').toLowerCase().startsWith(lang));
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+function show(t,on){$('en-sayTxt').textContent=t;$('en-say').classList.toggle('on',!!on)}
+function speak(parts){
+  if(!synth){show(parts.map(p=>p[0]).join(' … '));return}
+  synth.cancel();
+  parts=parts.filter(p=>p[1]==='en'||indo);
+  parts.forEach((p,i)=>{
+    const u=new SpeechSynthesisUtterance(p[0]);
+    const isEn=p[1]==='en';u.lang=isEn?'en-US':'id-ID';
+    const v=pick(isEn?'en':'id');if(v)u.voice=v;
+    u.rate=isEn?(slow?.7:.95):.95;u.pitch=1.15;
+    u.onstart=()=>show(p[0],true);
+    if(i===parts.length-1)u.onend=()=>$('en-say').classList.remove('on');
+    synth.speak(u);
+  });
+}
+const lesson=()=>L.find(x=>x.k===cur)||L[0];
+function tabs(){
+  $('en-tabs').innerHTML=L.map(x=>`<button class="tab" role="tab" data-k="${x.k}" aria-selected="${x.k===cur}">${esc(x.t)}</button>`).join('');
+}
+function pic(x,it){
+  if(x.sw)return `<span class="epic"><span class="sw" style="background:${it[2]}"></span></span>`;
+  if(x.num)return `<span class="epic num">${esc(it[2])}</span>`;
+  return `<span class="epic" aria-hidden="true">${it[2]}</span>`;
+}
+function render(){
+  const x=lesson();
+  $('en-lt').textContent=x.t;$('en-ld').textContent=x.d+' · '+x.items.length+' kata';
+  $('en-lesson').classList.toggle('quiz',quiz);
+  $('en-grid').innerHTML=x.items.map((it,i)=>`<button class="c" data-i="${i}" aria-label="${esc(it[0])}">${pic(x,it)}<span class="en">${esc(it[0])}</span><span class="idn">${esc(it[1])}</span></button>`).join('');
+  tabs();
+}
+function ask(){
+  const x=lesson();let n;
+  do{n=Math.floor(Math.random()*x.items.length)}while(x.items.length>1&&n===target);
+  target=n;const w=x.items[n][0];
+  const q=x.sw?`Find ${w.toLowerCase()}!`:x.num?`Find number ${w.toLowerCase()}!`:x.k==='hello'?`Where is “${w}”?`:`Where is the ${w.toLowerCase()}?`;
+  $('en-q').textContent=q;
+  speak([[q,'en'],[`Cari: ${x.items[n][1]}`,'id']]);
+}
+function setStars(n){stars=n;store.set('stars',n);$('en-stars').textContent='Bintang: '+n}
+const praise=['Great job, Guys!','Well done, Guys!','You are so smart!','Excellent!','Yay! Good job!'];
+$('en-grid').addEventListener('click',e=>{
+  const b=e.target.closest('.c');if(!b)return;
+  const x=lesson(),i=+b.dataset.i,it=x.items[i];
+  if(!quiz){
+    b.classList.add('hit');setTimeout(()=>b.classList.remove('hit'),150);
+    speak([[it[0],'en'],[`artinya ${it[1]}`,'id'],[it[0],'en']]);
+    return;
+  }
+  if(i===target){
+    b.classList.add('ok');setStars(stars+1);
+    const p=praise[Math.floor(Math.random()*praise.length)];
+    speak([[`${it[0]}! ${p}`,'en'],['Hebat!','id']]);
+    setTimeout(()=>{b.classList.remove('ok');ask()},2600);
+  }else{
+    b.classList.remove('no');void b.offsetWidth;b.classList.add('no');
+    speak([[`That is ${it[0]}. Try again!`,'en'],['Coba lagi ya','id']]);
+  }
+});
+$('en-tabs').addEventListener('click',e=>{
+  const b=e.target.closest('.tab');if(!b)return;
+  cur=b.dataset.k;store.set('lesson',cur);render();
+  const x=lesson();
+  if(quiz)ask();else speak([[x.intro,'en'],[x.d,'id']]);
+});
+function mode(q){
+  quiz=q;$('en-mLearn').setAttribute('aria-pressed',!q);$('en-mQuiz').setAttribute('aria-pressed',q);render();
+  if(q)ask();else{target=null;speak([['Let’s learn!','en'],['Ketuk gambarnya ya','id']])}
+}
+$('en-mLearn').onclick=()=>mode(false);$('en-mQuiz').onclick=()=>mode(true);
+$('en-rep').onclick=()=>{const t=$('en-q').textContent;if(t)speak([[t,'en']])};
+$('en-skip').onclick=()=>ask();
+const tog=(id,get,set)=>{const b=$(id);b.setAttribute('aria-pressed',get());b.onclick=()=>{set(!get());b.setAttribute('aria-pressed',get())}};
+tog('en-slow',()=>slow,v=>{slow=v;store.set('slow',v)});
+tog('en-indo',()=>indo,v=>{indo=v;store.set('indo',v)});
+$('en-start').onclick=()=>{
+  loadV();
+  const x=lesson();
+  speak([['Hello, Guys! Welcome to English class!','en'],['Halo Guys, ayo belajar bahasa Inggris!','id'],[x.intro,'en']]);
+};
+setStars(stars);render();
+
+})();
+
 /* ---------- Tombol menu ---------- */
-document.querySelectorAll('.part').forEach(b=>b.addEventListener('click',()=>{ beep([660],0.08); ({'1':restart,'2':startRead,'3':startWrite,'4':startMath})[b.dataset.go](); }));
+document.querySelectorAll('.part').forEach(b=>b.addEventListener('click',()=>{ beep([660],0.08); ({'1':restart,'2':startRead,'3':startWrite,'4':startMath,'5':startEnglish})[b.dataset.go](); }));
 document.querySelectorAll('[data-home]').forEach(b=>b.addEventListener('click',()=>{ try{speechSynthesis.cancel()}catch(e){} showScreen('home'); }));
 $('toPart2').addEventListener('click', startRead);
 $('again2').addEventListener('click', startRead);
